@@ -10,7 +10,7 @@
 
 <!-- ===== CONTACT / SOCIAL ===== -->
 <p align="center">
-  <a href="https://chanpreetsingh.tech"><img src="https://img.shields.io/badge/Portfolio-chanpreetsingh.tech-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.chanpreetsingh.dev"><img src="https://img.shields.io/badge/Portfolio-chanpreetsingh.tech-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/chanpreet-singh-259003259"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:chanpreet.singh.cv@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Jagga-tech/Jagga-tech/raw/main/resume.pdf"><img src="https://img.shields.io/badge/Résumé-Download-00ff88?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
