@@ -3,14 +3,14 @@
 
 <!-- ===== ANIMATED TAGLINE ===== -->
 <p align="center">
-  <a href="https://chanpreetsingh.tech">
+  <a href="https://www.chanpreetsingh.dev">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=640&lines=I+ship+AI-powered+products+that+solve+real+problems.;Product+strategy+meets+AI+engineering.;Founder+%40+Alovia+AI+%C2%B7+OpenAI+Student+Ambassador.;I+write+the+PRD%2C+then+I+build+the+thing." alt="What I do" />
   </a>
 </p>
 
 <!-- ===== CONTACT / SOCIAL ===== -->
 <p align="center">
-  <a href="https://www.chanpreetsingh.dev"><img src="https://img.shields.io/badge/Portfolio-chanpreetsingh.tech-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.chanpreetsingh.dev"><img src="https://img.shields.io/badge/Portfolio-chanpreetsingh.dev-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/chanpreet-singh-259003259"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:chanpreet.singh.cv@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Jagga-tech/Jagga-tech/raw/main/resume.pdf"><img src="https://img.shields.io/badge/Résumé-Download-00ff88?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
@@ -133,6 +133,6 @@ Administrative operations, scheduling, and student services.
 <!-- ===== FOOTER CTA ===== -->
 <p align="center">
   <strong>I build products that people actually use. Let's talk.</strong><br/>
-  <a href="https://chanpreetsingh.tech">chanpreetsingh.tech</a> &nbsp;·&nbsp;
+  <a href="https://www.chanpreetsingh.dev">chanpreetsingh.dev</a> &nbsp;·&nbsp;
   <a href="mailto:chanpreet.singh.cv@gmail.com">chanpreet.singh.cv@gmail.com</a>
 </p>
